@@ -130,15 +130,6 @@
   - `@types/react-dom`
   - `@types/node`
 
-## Project Structure
-
-src/
-├── app/ # Next.js App Router
-├── components/ # React components
-├── lib/ # Utility functions
-├── types/ # TypeScript types
-└── prisma/ # Database schema
-
 ## Environment Setup
 
 Required environment variables:
